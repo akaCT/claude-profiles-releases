@@ -6,6 +6,15 @@
     <description>Updates for SupaConductor</description>
     <language>en</language>
     <item>
+      <title>Version 0.5.1</title>
+      <pubDate>Sat, 12 Dec 2026 15:44:31 +0000</pubDate>
+      <sparkle:version>501</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>If a hook on this Mac writes Claude Code usage files to ~/.claude/meter, tagged with the account's organization, the app reads them and shows the newest matching reading for each account, so the row stays current while Claude desktop has paused its own usage updates. Accounts with no such files show their other sources, each labeled with its age.</li><li>Meter readings go on the row of the account the session is billed to, and a Claude Code session started inside a Claude desktop window no longer puts its status line numbers on another account's row.</li><li>A reading over 30 minutes old says when it was taken ("98 percent of weekly as of 9:12 PM") in the forecast and the Morning Briefing.</li><li>An account's usage alerts wait until its reading is under 30 minutes old, and its submenu says so while the reading is up to 6 hours old.</li><li>In the forecast, a new week's pace starts from 0.</li></ul>]]></description>
+      <enclosure url="https://github.com/akaCT/claude-profiles-releases/releases/download/v0.5.1/SupaConductor.zip" sparkle:edSignature="pvXxf8A/cmSG962xMTsxS1JigzUHQ5N7XeKkdZwYljr4iZFxL+XuzM2ugAZFEtYXdyCs3fAV0AA2+ca0BtnBDQ==" length="5137241" type="application/octet-stream" />
+    </item>
+<item>
       <title>Version 0.5.0</title>
       <pubDate>Wed, 11 Nov 2026 07:19:59 +0000</pubDate>
       <sparkle:version>500</sparkle:version>
